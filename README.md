@@ -2,6 +2,8 @@
 
 This is a macOS desktop application built with Tauri for detecting browser-based applications installed on your Mac, including Electron, CEF, NWJS, and more.
 
+![alt text](<Screenshot 2025-08-12 at 17.02.21.png>)
+
 ## ✨ Features
 
 - 🔍 **Smart Detection**: Automatically scans `/Applications` and `~/Applications` directories
@@ -138,7 +140,7 @@ If you encounter any issues or have improvement suggestions, please submit them 
 
 ## 📈 Version History
 
-- **v0.1.0**: Initial version
+- **v1.0**: Initial version
   - Basic application scanning functionality
   - Support for major framework type detection
   - Responsive user interface
